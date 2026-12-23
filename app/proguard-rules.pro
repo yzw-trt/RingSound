@@ -1,0 +1,5 @@
+-keep class com.whl.quickjs.** { *; }
+-keep class com.ringsound.app.** { *; }
+-dontwarn org.bouncycastle.**
+-dontwarn org.conscrypt.**
+-dontwarn org.openjsse.**
